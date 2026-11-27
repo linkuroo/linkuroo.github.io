@@ -163,6 +163,7 @@ body {
 .m3-palette-bar {
     display: flex;
     gap: 8px;
+    flex-wrap: wrap;
 }
 
 .tone-pill {
@@ -432,6 +433,38 @@ body {
 
 .m3-clock-caption {
     font-size: 0.78rem;
+    color: var(--md-sys-color-on-surface-variant);
+}
+
+/* Live Weather Card */
+.m3-card-weather {
+    grid-column: span 1;
+    background: var(--md-sys-color-surface-container);
+}
+
+.m3-weather-body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.m3-weather-temp {
+    font-size: 2.8rem;
+    font-weight: 800;
+    line-height: 1;
+    color: var(--md-sys-color-primary);
+}
+
+.m3-weather-condition {
+    margin-top: 8px;
+    font-size: 0.85rem;
+    color: var(--md-sys-color-on-surface);
+}
+
+.m3-weather-details,
+.m3-weather-updated {
+    margin-top: 6px;
+    font-size: 0.72rem;
     color: var(--md-sys-color-on-surface-variant);
 }
 
@@ -708,6 +741,7 @@ body {
     .m3-card-hero,
     .m3-card-stat,
     .m3-card-time,
+    .m3-card-weather,
     .m3-card-featured,
     .m3-card-stack,
     .m3-card-archive,

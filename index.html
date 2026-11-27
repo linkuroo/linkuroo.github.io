@@ -16,7 +16,7 @@
     <header class="m3-app-bar">
         <div class="m3-brand">
             <span class="m3-shape-logo"></span>
-            <span class="m3-brand-title">linkuro.space</span>
+            <span class="m3-brand-title">linkuro</span>
         </div>
         <div class="m3-palette-bar">
             <button class="tone-pill active" data-tone="coral" title="Warm Tone">
@@ -60,11 +60,11 @@
                 </div>
 
                 <div class="m3-hero-actions">
-                    <a href="https://t.me/linkuroo" target="_blank" class="m3-btn-filled">
+                    <a href="https://t.me/linkuroo" target="_blank" rel="noopener noreferrer" class="m3-btn-filled">
                         <span class="material-symbols-rounded">send</span>
                         <span>Написать в тг</span>
                     </a>
-                    <a href="https://github.com/linkuroo" target="_blank" class="m3-btn-tonal">
+                    <a href="https://github.com/linkuroo" target="_blank" rel="noopener noreferrer" class="m3-btn-tonal">
                         <span class="material-symbols-rounded">terminal</span>
                         <span>Гитхаб</span>
                     </a>
@@ -80,7 +80,7 @@
                     <span class="m3-label-sm">В ТЕМЕ</span>
                 </div>
                 <div class="m3-stat-body">
-                    <span class="m3-stat-hero">~2.5</span>
+                    <span class="m3-stat-hero">~3.0</span>
                     <span class="m3-stat-desc">года угораю по коду, железу и настройке систем</span>
                 </div>
             </div>
@@ -109,7 +109,7 @@
                     <p class="m3-body-m">Свой VPN-сервис: быстрые защищенные туннели, обход блокировок, настройка протоколов и серверов на Linux.</p>
                     <div class="m3-tag-row">
                         <span class="m3-chip">VPN</span>
-                        <span class="m3-chip">Linux</span>
+
                         <span class="m3-chip">VLESS / Xray</span>
                     </div>
                 </div>
@@ -120,6 +120,22 @@
                         <div class="cluster-shape shape-3"></div>
                     </div>
                 </div>
+            </div>
+
+            <!-- Live Weather -->
+            <div class="m3-card m3-card-weather" aria-live="polite">
+                <div class="m3-card-header">
+                    <span class="m3-icon-badge">
+                        <span class="material-symbols-rounded" id="weatherIcon">partly_cloudy_day</span>
+                    </span>
+                    <span class="m3-label-sm">ПОГОДА • КРАСНОДАР</span>
+                </div>
+                <div class="m3-weather-body">
+                    <span class="m3-weather-temp" id="weatherTemperature">--°</span>
+                    <span class="m3-weather-condition" id="weatherCondition">Загружаем погоду…</span>
+                    <span class="m3-weather-details" id="weatherDetails"></span>
+                </div>
+                <span class="m3-weather-updated" id="weatherUpdated"></span>
             </div>
 
             <!-- 5. С чем нравится возиться (2x1) -->
@@ -169,7 +185,14 @@
                     <span class="m3-label-sm">МОИ ПРОЕКТЫ</span>
                 </div>
                 <div class="m3-archive-list">
-                    <a href="https://t.me" target="_blank" class="m3-list-item">
+                    <div class="m3-list-item" title="Проект на технических работах">
+                        <div class="item-text">
+                            <strong>AONO VPN</strong>
+                            <span>На тех. работах</span>
+                        </div>
+                        <span class="material-symbols-rounded list-arrow">build</span>
+                    </div>
+                    <a href="https://t.me" target="_blank" rel="noopener noreferrer" class="m3-list-item">
                         <div class="item-text">
                             <strong>Telegram Bot</strong>
                             <span>Автоматизация & функционал</span>
@@ -195,15 +218,15 @@
                     <span class="m3-label-sm">ГДЕ Я ЕСТЬ</span>
                 </div>
                 <div class="m3-connect-links">
-                    <a href="https://t.me/linkuroo" target="_blank" class="m3-connect-btn">
+                    <a href="https://t.me/linkuroo" target="_blank" rel="noopener noreferrer" class="m3-connect-btn">
                         <span>Telegram</span>
                         <span class="material-symbols-rounded">north_east</span>
                     </a>
-                    <a href="https://open.spotify.com/user/31drl6rfiakjsrbdxo3n6rieb67e?si=f9d730b8c7574f0c" target="_blank" class="m3-connect-btn">
+                    <a href="https://open.spotify.com/user/31drl6rfiakjsrbdxo3n6rieb67e?si=f9d730b8c7574f0c" target="_blank" rel="noopener noreferrer" class="m3-connect-btn">
                         <span>Spotify</span>
                         <span class="material-symbols-rounded">north_east</span>
                     </a>
-                    <a href="https://github.com/linkuroo" target="_blank" class="m3-connect-btn">
+                    <a href="https://github.com/linkuroo" target="_blank" rel="noopener noreferrer" class="m3-connect-btn">
                         <span>GitHub</span>
                         <span class="material-symbols-rounded">north_east</span>
                     </a>
